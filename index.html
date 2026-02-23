@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1 style="text-align: center">Hangman Game</h1>
+    <input type="text" id="input" maxlength="1" />
+    <button id="button">Enter</button>
+    <br />
+    <p id="display"></p>
+
+    <div id="lives">
+      Lives Left:
+      <span id="livesCount"></span>
+    </div>
+
+    <script type="module">
+      import { faker } from "https://esm.sh/@faker-js/faker";
+      window.faker = faker;
+    </script>
+    <script type="module" src="card9.js"></script>
+  </body>
+</html>
